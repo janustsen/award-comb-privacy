@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Award Comb Apply extension: Privacy</title>
+<style>body{max-width:42rem;margin:3rem auto;padding:0 1.25rem;font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color:#111827}h1{font-size:1.8rem;line-height:1.2}h2{font-size:1.15rem;margin-top:2rem}li{margin:.35rem 0}.muted{color:#6b7280;font-size:.9rem}</style>
+</head>
+<body>
+<h1>Award Comb Apply extension: Privacy</h1>
+<p class="muted">Last updated December 12, 2026</p>
+<p>Award Comb Apply is a Chrome extension that fills scholarship application forms with details from your own Award Comb account, after you approve every answer. It works only on a page where you click its icon. This page covers the extension.</p>
+
+<h2>What it reads</h2>
+<p>When you click the icon, the extension reads the form fields on that page: their labels, types and options. It does not read the page's other text, your cookies, the query string of the page's address, or anything you already typed.</p>
+
+<h2>What it sends and stores</h2>
+<ul>
+<li>The field descriptions go to Award Comb's own server, which returns the answers it can fill from your profile. Your profile can hold your name, email address, phone number, date of birth, address and school details.</li>
+<li>When you approve, the answers you approved are stored with your Award Comb account, together with the form's site, path and title.</li>
+<li>After a fill, a receipt is stored with your account: the field labels, whether each was filled, the form's address without its query string, timings and a one-way hash of the written values. The values themselves are not in the receipt.</li>
+<li>In your browser, the extension keeps a connection token for your Award Comb account and the current form's state for that tab. On our server the token is kept only as a one-way hash and expires after 90 days.</li>
+</ul>
+
+<h2>What it never does</h2>
+<p>It never submits a form and never clicks a button or link. It never signs in to a funder's site, and it never sees or stores a password. It never uploads files, types signatures, ticks certification boxes, fills parent or guardian fields or touches a CAPTCHA. It never overwrites something you typed.</p>
+
+<h2>Permissions</h2>
+<p>The extension can always reach Award Comb's own server. It gets access to a funder's site only when you approve an application there, for that one site, so that later pages of the same form can be filled. That access is removed when you press Done or close the application's last tab.</p>
+
+<h2>Sharing</h2>
+<p>We do not sell this data. We do not use it for advertising or for credit or lending decisions, and no analytics service, AI model or other third party receives it. It is used only to fill your own applications. People read it only when you ask us for help.</p>
+<p>Our use of information received through the extension follows the <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use">Chrome Web Store User Data Policy</a>, including its Limited Use requirements.</p>
+
+<h2>Your choices</h2>
+<p>Disconnect in the extension deletes the token in your browser and on our server. Removing the extension deletes everything it stored in your browser. Deleting your Award Comb account deletes your approvals and receipts.</p>
+
+<h2>Children</h2>
+<p>Award Comb accounts are for people 13 and older. The extension is not directed at children under 13.</p>
+
+<h2>Changes and contact</h2>
+<p>If this page changes in a way that affects what the extension does with your information, we will update it here before the change takes effect. Questions: <a href="https://github.com/janustsen/award-comb-privacy/issues">open an issue on this page's repository</a>.</p>
+</body>
+</html>
